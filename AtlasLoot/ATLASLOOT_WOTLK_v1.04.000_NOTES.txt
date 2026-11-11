@@ -1,0 +1,15 @@
+AtlasLoot WotLK 3.3.5a fork v1.04.000
+Forked from AtlasLoot v5.11.04
+Maintainer: Sinus_Iridum
+
+Standalone Wishlist Manager
+- Adds a real Wishlist Library to the standalone configuration GUI.
+- Browse Current Character, All Own Lists, or Shared Lists.
+- Each wishlist row shows its icon, owner/source, and item count.
+- Manage default list, open contents, reorder, edit, share, and delete directly from the new GUI.
+- Add Wishlist and Wishlist Transfer are available from the library header.
+- Library view preference is remembered.
+- Standalone manager refreshes immediately after wishlist mutations.
+- Exposes the existing transfer panel correctly to the standalone GUI.
+
+Original Blizzard Interface Options wishlist page remains available through Legacy Manager.

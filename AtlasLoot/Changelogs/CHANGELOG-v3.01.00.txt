@@ -1,0 +1,6 @@
+AtlasLoot v3.01.00
+
+- Replaced EquipCompare support with Blizzards own function (thanks to siena for
+  fasttracking this).
+- Updated for changes to Babble-Tradeskill.
+- Fixed a bug in the BFD loot tables.

@@ -1,0 +1,5 @@
+AtlasLoot v4.04.00
+
+- Updated for Patch 2.4.
+- Updated for Atlas 1.11.0.
+- Added Sunwell Plateau loot.

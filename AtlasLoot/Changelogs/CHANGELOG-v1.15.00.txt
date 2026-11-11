@@ -1,0 +1,5 @@
+AtlasLoot v1.15.00
+
+- Added Warsong Gulch Rep Rewards.
+- Added Zandalar Signets.
+- Added ZG Trash drops.

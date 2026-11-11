@@ -1,0 +1,4 @@
+AtlasLoot v4.01.02
+
+- Updated for Atlas 1.10.1.
+- Added BoE World Epics (thanks Lothaer!).

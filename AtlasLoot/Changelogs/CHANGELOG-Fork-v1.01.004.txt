@@ -1,0 +1,7 @@
+AtlasLoot v1.01.004
+
+- Removed the extra solid black overlay texture.
+- Reworked the Wishlist Menu popup background after the previous readability fix made
+  it too flat/black.
+- Uses Blizzard dialog-frame background/border so the menu is opaque enough to read
+  but still visually styled instead of a plain black block.

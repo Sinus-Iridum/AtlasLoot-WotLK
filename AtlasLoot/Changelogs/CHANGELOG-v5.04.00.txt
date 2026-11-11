@@ -1,0 +1,5 @@
+AtlasLoot v5.04.00
+
+- Added New Event: The Argent Tournament.
+- Added Tier 8 (Ulduar) Sets.
+- Added Cooking to 450 skill, all professions updated for Patch 3.1.

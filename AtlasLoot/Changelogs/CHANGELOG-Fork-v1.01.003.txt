@@ -1,0 +1,5 @@
+AtlasLoot v1.01.003
+
+- Added a solid black menu interior texture behind the menu controls.
+- Reworked Wishlist Menu popup background so it is no longer overly transparent.
+- Packed as the full AtlasLoot package, including all module folders.

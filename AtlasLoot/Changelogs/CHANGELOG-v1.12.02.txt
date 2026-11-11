@@ -1,0 +1,3 @@
+AtlasLoot v1.12.02
+
+- Added Chinese translation from unauthorised thewow.cn version.

@@ -1,0 +1,3 @@
+AtlasLoot v1.4.01
+
+- Added support for EquipCompare.

@@ -1,0 +1,4 @@
+AtlasLoot v1.6.0
+
+- Added asurn's data: UBRS, Strat (partial), DM Tribute and many drop rates (That was
+  AWESOME).

@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.01.003 - Wishlist menu readability fix
+
+- Reworked Wishlist Menu popup background so it is no longer overly transparent.
+- Added a solid black menu interior texture behind the menu controls.
+- Kept the popup itself independent from the main Wishlist tab; no item-list, transfer, or tooltip-tracker logic changes.
+- Packed as the full AtlasLoot package, including all module folders.

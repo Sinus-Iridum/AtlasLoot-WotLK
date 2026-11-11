@@ -1,0 +1,5 @@
+AtlasLoot v1.15.06
+
+- Updated Ouro Loot.
+- Updated Naxx Loot.
+- Added Tablet of Flame Shock VI.

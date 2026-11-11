@@ -1,0 +1,5 @@
+AtlasLoot v1.7.0
+
+- Added bug fix to deal with Atlas's new startup.
+- Fix to DM North (de) due to text change in Atlas 1.7.
+- Fix to SM (de) due to text change in Atlas 1.7.

@@ -1,0 +1,11 @@
+AtlasLoot WotLK 3.3.5a v1.01.005 - fork metadata convention update
+
+This package contains the same accepted v1.01.005 addon functionality.
+Only release/versioning metadata was corrected to the current fork convention.
+
+- Restored compatibility-facing standard Version metadata to v5.11.04.
+- Added X-Fork-Version: 1.01.005.
+- Added/updated X-AtlasLootBuild metadata.
+- Fork author and maintainer: Sinus_Iridum.
+- Preserved original author Hegarol and original Interface 30300 metadata.
+- No functional addon code changes in this metadata-only repack.

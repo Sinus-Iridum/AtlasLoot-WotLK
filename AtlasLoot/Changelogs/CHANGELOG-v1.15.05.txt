@@ -1,0 +1,5 @@
+AtlasLoot v1.15.05
+
+- Fixed Red Dragonscale Breastplate (en).
+- Added Primal Hakkari Idol.
+- Added the Polymorph: Turtle book for Mages.

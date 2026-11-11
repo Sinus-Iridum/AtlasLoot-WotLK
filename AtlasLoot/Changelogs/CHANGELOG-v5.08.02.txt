@@ -1,0 +1,4 @@
+AtlasLoot v5.08.02
+
+- Moved T2 Helms to Nefarian.
+- Fixed bug where selection of default wishlist was not preserved.

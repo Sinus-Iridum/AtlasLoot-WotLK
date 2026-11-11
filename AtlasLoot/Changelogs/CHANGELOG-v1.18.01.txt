@@ -1,0 +1,6 @@
+AtlasLoot v1.18.01
+
+- Changed (no iteminfo) to (unsafe) in the English translation as the old text was
+  confusing people.
+- Fixed Armaments and Regalia drop rates in AQ40.
+- Added error tooltip for 'unsafe' item links.

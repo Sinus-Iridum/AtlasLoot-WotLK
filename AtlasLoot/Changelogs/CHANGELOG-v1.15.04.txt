@@ -1,0 +1,5 @@
+AtlasLoot v1.15.04
+
+- Updated Simp.
+- Added new ZG drops.
+- Fixed popup bug on non-english clients.

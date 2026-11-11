@@ -1,0 +1,4 @@
+AtlasLoot v1.17.01
+
+- Fixed problem for external addons hooking into Atlasloot.
+- Fixed framestrata error appearing in FrameXML.log.

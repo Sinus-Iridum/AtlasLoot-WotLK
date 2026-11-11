@@ -1,0 +1,8 @@
+AtlasLoot v1.00.001
+
+- Changed the Interface Options button text from "Wishlist Transfer..." to "Wishlist
+  Transfer".
+- Changed the Wishlist Transfer popup background to explicit black transparent
+  styling.
+- Moved the transfer popup off TOOLTIP strata so Dewdrop dropdown menus render above
+  it and remain clickable.

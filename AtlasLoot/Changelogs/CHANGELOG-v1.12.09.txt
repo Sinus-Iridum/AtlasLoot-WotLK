@@ -1,0 +1,5 @@
+AtlasLoot v1.12.09
+
+- Updated French and German localisations.
+- Added Smoking Heart of the Mountain to Lord Roccor (BRD).
+- Added Solakar Flamewreaths loot to 'Father Flame' on UBRS.

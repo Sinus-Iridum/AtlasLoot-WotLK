@@ -1,0 +1,5 @@
+AtlasLoot v2.01.00
+
+- Updated to work with Atlas 1.8.6 (still completely Alphamap compatible).
+- Added optional FuBar Support (install AtlasLootFu to use it).
+- Added Toggle button for the AtlasLoot panel.

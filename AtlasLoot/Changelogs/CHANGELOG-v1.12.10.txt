@@ -1,0 +1,4 @@
+AtlasLoot v1.12.10
+
+- Updated French, German, Simp.
+- Added Ace of Warlords, Ace of Portals.

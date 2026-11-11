@@ -1,0 +1,4 @@
+AtlasLoot v1.18.04
+
+- Fixed the Lootlink bug some were having.
+- Added Brood of Nozdormu Rings to the AQ40 page.

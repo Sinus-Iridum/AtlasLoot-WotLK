@@ -1,0 +1,3 @@
+AtlasLoot v3.00.04
+
+- Fixes for French and Spanish.

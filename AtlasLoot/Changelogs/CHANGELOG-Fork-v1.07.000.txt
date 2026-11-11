@@ -1,0 +1,4 @@
+AtlasLoot v1.07.000
+
+- Moved wishlist transfers into the wishlist workspace and added a preview for copies,
+  replacements, skips, and conflicts.

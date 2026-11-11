@@ -1,0 +1,3 @@
+AtlasLoot v1.6.07
+
+- Fixed minor bug in German client.

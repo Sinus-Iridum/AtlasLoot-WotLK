@@ -1,0 +1,6 @@
+AtlasLoot v1.12.08
+
+- Fixed some more typos in the English version.
+- Updated German Translation.
+- Added World Spawns in anticipation of a new Atlas version and to give translators
+  time to work on it.

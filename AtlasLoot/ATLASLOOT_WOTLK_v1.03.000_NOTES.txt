@@ -1,0 +1,28 @@
+AtlasLoot WotLK 3.3.5a fork - v1.03.000
+
+Standalone Configuration GUI
+- Adds a new self-contained AtlasLoot configuration window with a dark framed theme,
+  accent borders, compact navigation, grouped option cards and subtle gradients.
+- The original Blizzard Interface Options pages remain registered and unchanged.
+- /al options and Shift-click launcher actions now open the standalone configuration.
+- /alconfig and /alc open the standalone configuration directly.
+- /al legacy opens the original AtlasLoot Interface Options page directly.
+
+Standalone pages
+- General: tooltip provider, loot-table display, browser style, crafted-item behavior,
+  browser scale and core option toggles.
+- Wishlist: wishlist markers, sharing behavior, default-list behavior, tooltip notes,
+  marker scope, Add Wishlist, Wishlist Transfer and a Legacy Manager shortcut.
+- Filters: enable/disable filtering, Select All, class preset, and every existing
+  equipment filter category.
+- Modules: installed/loaded module status, startup-loading preference and Load All Now.
+- Maintenance: loot-browser shortcut, legacy options shortcut, window-position reset,
+  existing AtlasLoot reset operations and compatibility notes.
+- About: upstream/fork/client build information.
+
+Implementation notes
+- Uses stock WotLK 3.3.5a frame APIs and AtlasLoot's existing saved settings.
+- Does not require Skinner, kgPanels, ElvUI, AceGUI or any additional library.
+- Adds small Filter and Wishlist helper APIs so the standalone GUI reuses existing
+  definitions and realm-aware wishlist state instead of maintaining duplicate data.
+- Window position and last-selected page are stored in the existing AceDB profile.

@@ -1,0 +1,4 @@
+AtlasLoot v1.11.05
+
+- Updated French and German Translations.
+- Added AQ20 and ZG Class Sets.

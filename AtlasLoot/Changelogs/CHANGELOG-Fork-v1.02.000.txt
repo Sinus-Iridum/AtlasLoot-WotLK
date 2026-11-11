@@ -1,0 +1,6 @@
+AtlasLoot v1.02.000
+
+- Removes per-frame polling from the default-Wishlist checkboxes; state is refreshed
+  only when needed.
+- Adds a lazy itemID -> wishlist membership index for regular item-tooltip tracking.
+- Restores the existing receive-side spam limiter.

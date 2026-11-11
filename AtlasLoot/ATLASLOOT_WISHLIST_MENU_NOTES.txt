@@ -1,0 +1,7 @@
+AtlasLoot WotLK 3.3.5a v1.01.001 - Wishlist menu cleanup
+
+- Moved wishlist option checkboxes and action buttons into a single popup menu opened by "Wishlist Menu".
+- The Wishlist options tab now keeps the main area focused on the wishlist list itself.
+- Moved Add Wishlist, Wishlist Transfer, Show all/own/shared Wishlists, and behavior toggles into the menu.
+- Added hover tooltips explaining each menu control.
+- Updated build metadata to v1.01.001.

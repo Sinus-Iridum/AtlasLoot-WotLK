@@ -1,0 +1,6 @@
+AtlasLoot v1.01.002
+
+- Reduced the Wishlist Menu popup backdrop opacity so it no longer heavily darkens the
+  AtlasLoot wishlist page behind it.
+- The menu remains black/transparent, but is much lighter than v1.01.001.
+- Wishlist Transfer now closes the menu before opening the transfer panel.

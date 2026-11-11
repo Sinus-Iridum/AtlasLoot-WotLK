@@ -1,0 +1,5 @@
+AtlasLoot v1.9.0
+
+- Fixed floating Options title.
+- Fixed the boss titles.
+- Added start of Scholo.

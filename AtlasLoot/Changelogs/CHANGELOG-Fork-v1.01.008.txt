@@ -1,0 +1,6 @@
+AtlasLoot v1.01.008
+
+- Fixes intermittent greyed/unresponsive entries in the compact Wishlist Menu after
+  toggling dependent options.
+- Removed manual Dewdrop Refresh(1) calls from menu callbacks.
+- No SavedVariables format changes.

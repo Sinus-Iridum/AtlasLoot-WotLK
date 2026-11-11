@@ -1,0 +1,3 @@
+AtlasLoot v1.2.06
+
+- Added code to allow drop rate to be added to tooltips, regardless of tooltip mode.

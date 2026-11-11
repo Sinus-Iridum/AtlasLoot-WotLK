@@ -1,0 +1,3 @@
+AtlasLoot v1.15.03
+
+- Fixed ZF to mach Atlas v1.7.4.

@@ -1,0 +1,5 @@
+AtlasLoot v1.12.00
+
+- Added Korean localisation provided by k2hyun.
+- Fixed French localisation to work with Atlas 1.7.2.
+- Added a symbol to the right of boss line to indicate if there is loot.

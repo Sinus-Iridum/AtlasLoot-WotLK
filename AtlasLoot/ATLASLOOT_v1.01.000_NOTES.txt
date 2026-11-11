@@ -1,0 +1,10 @@
+AtlasLoot WotLK 3.3.5a v1.01.000 - Wishlist tooltip tracker
+
+- Adds wishlist tracker notes to regular item tooltips.
+- Hovering an item can now show lines like:
+  AtlasLoot Wishlist:
+  • CharacterName — Wishlist Name
+- Scans AtlasLootWishList["Own"] across all characters, so this can be used as an alt wishlist tracker.
+- Adds a Wishlist option checkbox: Show Wishlist notes on item tooltips.
+- The tooltip option defaults to enabled for the current character.
+- Tooltip lines are capped to prevent extremely large tooltips.

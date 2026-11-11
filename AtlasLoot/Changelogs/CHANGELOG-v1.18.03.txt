@@ -1,0 +1,3 @@
+AtlasLoot v1.18.03
+
+- Updates for all localisations except Korean.

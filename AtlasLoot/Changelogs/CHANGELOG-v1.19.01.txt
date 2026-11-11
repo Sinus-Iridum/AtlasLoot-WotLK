@@ -1,0 +1,5 @@
+AtlasLoot v1.19.01
+
+- Added Book of Ferocious Bite V.
+- Fixed T1 BoE bug.
+- Added Rep rewards for all factions (thanks condor2k for finishing the research).

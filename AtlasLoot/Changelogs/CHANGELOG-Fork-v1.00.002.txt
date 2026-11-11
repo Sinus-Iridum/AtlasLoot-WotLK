@@ -1,0 +1,7 @@
+AtlasLoot v1.00.002
+
+- Promotes AtlasLoot's bundled Dewdrop dropdown menus from FULLSCREEN_DIALOG to
+  TOOLTIP strata.
+- Raises Dewdrop menu frame levels so transparent tooltip/wishlist/addon overlay
+  frames are less likely to cover menu rows.
+- Applies the same strata bump to the Wishlist Transfer dropdown levels.

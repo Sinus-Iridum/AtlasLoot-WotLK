@@ -1,0 +1,5 @@
+AtlasLoot v4.01.00
+
+- Added 'World Events' section, more content there very soon.
+- Added loot to the Entrace map mobs.
+- Added the 2 centaur factions.

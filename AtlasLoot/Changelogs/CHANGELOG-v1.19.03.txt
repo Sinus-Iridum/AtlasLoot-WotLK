@@ -1,0 +1,3 @@
+AtlasLoot v1.19.03
+
+- Added AQ Opening quest chain to the AQ40 page.

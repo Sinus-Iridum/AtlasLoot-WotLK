@@ -1,0 +1,3 @@
+AtlasLoot v1.11.07
+
+- Added AQ40 Class Set.

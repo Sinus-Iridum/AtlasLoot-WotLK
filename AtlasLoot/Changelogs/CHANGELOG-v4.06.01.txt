@@ -1,0 +1,5 @@
+AtlasLoot v4.06.01
+
+- Updated Brewfest section.
+- Added loot table for Coren Direbrew (Brewfest).
+- Added Don Carlos loot table.

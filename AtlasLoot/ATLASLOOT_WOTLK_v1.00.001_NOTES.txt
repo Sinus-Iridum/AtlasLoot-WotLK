@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.00.001 - Wishlist Transfer panel polish/hotfix
+
+- Changed the Interface Options button text from "Wishlist Transfer..." to "Wishlist Transfer".
+- Changed the Wishlist Transfer popup background to explicit black transparent styling.
+- Moved the transfer popup off TOOLTIP strata so Dewdrop dropdown menus render above it and remain clickable.
+- Kept original AtlasLoot and fork metadata intact in the .toc.

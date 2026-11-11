@@ -1,0 +1,8 @@
+AtlasLoot v1.02.001
+
+- Loot tables, set pages, item navigation and Search could error in Core/AtlasLoot.lua
+  while checking whether wishlist marking was enabled.
+- The old display path still looked up AtlasLootWishList["Options"] by
+  UnitName("player"), while v1.02.000 migrated those options to Name-Realm keys.
+- Wishlist marking now resolves the realm-aware key first, falls back to the legacy
+  short-name key when needed, and safely handles a missing options table.

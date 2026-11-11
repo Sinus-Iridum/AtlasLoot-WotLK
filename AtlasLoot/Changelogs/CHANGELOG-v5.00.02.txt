@@ -1,0 +1,5 @@
+AtlasLoot v5.00.02
+
+- Fixed a bug with Tier4/5/6 Sets being scrambled up.
+- Fixed a bug with searching.
+- Fixed a bug for displaying drop rates.

@@ -1,0 +1,4 @@
+AtlasLoot v1.6.01
+
+- Fix AQ20 Formatting.
+- Fix AQ20 for German Client.

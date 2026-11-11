@@ -1,0 +1,3 @@
+AtlasLoot v1.18.02
+
+- Updated version check for Atlas 1.8.1.

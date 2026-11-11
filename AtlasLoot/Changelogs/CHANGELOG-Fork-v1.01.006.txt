@@ -1,0 +1,6 @@
+AtlasLoot v1.01.006
+
+- Removed the obsolete hidden large Wishlist popup and its unused controls; the
+  accepted compact Dewdrop menu remains.
+- Removed an unused Wishlist helper left from the popup transition.
+- Named-wishlist item lookup no longer aborts at the first non-matching wishlist.

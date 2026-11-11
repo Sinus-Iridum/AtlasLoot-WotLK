@@ -1,0 +1,5 @@
+AtlasLoot v3.00.00
+
+- Updated for WoW Patch 2.01.00.
+- Added Crafted Sets and more pre-60 sets.
+- Switched to a Dewdrop menu for the standalone loot browser.

@@ -1,0 +1,4 @@
+AtlasLoot v1.10.00
+
+- Fixed Felheart Slippers bug.
+- Fixed Blessed Qiraji Warhammer bug.

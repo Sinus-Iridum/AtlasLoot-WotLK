@@ -1,0 +1,12 @@
+AtlasLoot WotLK 3.3.5a fork v1.06.001
+Forked from AtlasLoot v5.11.04
+Maintainer: Sinus_Iridum
+
+Wishlist workspace hotfix
+- Replaces the Wishlist Transfer panel's Dewdrop-backed selectors with a self-contained popup list so no invisible full-screen click catcher can lock the transfer window.
+- Transfer window now uses normal DIALOG layering, explicit X/Close handling, and is registered for Escape closing.
+- Transfer menu supports mouse-wheel scrolling for long character/wishlist lists.
+- Moving the large Wishlist workspace temporarily hides the two heavy scroll regions to reduce drag-time FPS loss, restoring them immediately on release.
+- Live splitter and window resize layout work is throttled instead of recalculating every rendered frame.
+- Removing an item now prints an explicit, high-visibility AtlasLoot Wishlist removal message in chat.
+- No confirmation popup was added for item removal.

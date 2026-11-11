@@ -1,0 +1,8 @@
+AtlasLoot v1.06.001
+
+- Replaces the Wishlist Transfer panel's Dewdrop-backed selectors with a
+  self-contained popup list so no invisible full-screen click catcher can lock the
+  transfer window.
+- Transfer window now uses normal DIALOG layering, explicit X/Close handling, and is
+  registered for Escape closing.
+- Transfer menu supports mouse-wheel scrolling for long character/wishlist lists.

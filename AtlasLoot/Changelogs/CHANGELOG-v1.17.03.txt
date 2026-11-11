@@ -1,0 +1,5 @@
+AtlasLoot v1.17.03
+
+- Added PvP, T2, T1, T0 Armour sets (thanks to Asurn for helping with data
+  assimilation).
+- Removed the default 'Boss:' prefix from headers that didn't need them.

@@ -1,0 +1,5 @@
+AtlasLoot v1.13.00
+
+- Updated German, Simp.
+- Added Dire Maul Books.
+- Moved Solekar Flamewreath to his own table (de only).

@@ -1,0 +1,12 @@
+AtlasLoot WotLK 3.3.5a fork v1.06.000
+
+Standalone Wishlist resizing and layout update
+
+- Adds a draggable vertical splitter between the Wishlist library and item pane.
+- Splitter position is remembered between sessions.
+- Adds a bottom-right resize grip for the whole standalone Wishlist window.
+- Window width/height are remembered between sessions.
+- Adds sensible minimum window/pane sizes so controls cannot collapse into each other.
+- Wishlist rows, item rows, scroll children, titles and action controls respond to size changes.
+- Fixes the standalone Transfer button by forcing the existing transfer panel above the Wishlist workspace and raising it when opened.
+- No Wishlist SavedVariables schema or item/list data format changes.

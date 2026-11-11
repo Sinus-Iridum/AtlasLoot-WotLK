@@ -1,0 +1,5 @@
+AtlasLoot v1.06.000
+
+- Adds a draggable vertical splitter between the Wishlist library and item pane.
+- Adds a bottom-right resize grip for the whole standalone Wishlist window.
+- Adds sensible minimum window/pane sizes so controls cannot collapse into each other.

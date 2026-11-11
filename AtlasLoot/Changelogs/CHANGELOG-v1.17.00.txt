@@ -1,0 +1,4 @@
+AtlasLoot v1.17.00
+
+- Added T3 Sets to Naxx page.
+- Added the Observer to DM North on Gordok's table.

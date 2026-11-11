@@ -1,0 +1,5 @@
+AtlasLoot v1.01.000
+
+- Adds wishlist tracker notes to regular item tooltips.
+- Adds a Wishlist option checkbox: Show Wishlist notes on item tooltips.
+- Hovering an item can now show lines like:.

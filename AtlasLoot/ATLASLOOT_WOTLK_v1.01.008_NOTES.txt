@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.01.008 - Wishlist menu state refresh fix
+
+- Fixes intermittent greyed/unresponsive entries in the compact Wishlist Menu after toggling dependent options.
+- Removed manual Dewdrop Refresh(1) calls from menu callbacks. Dewdrop already refreshes the active menu automatically after a callback; manually refreshing from inside the callback caused re-entrant button recycling and stale/disabled row state.
+- No SavedVariables format changes.
+- Based on accepted v1.01.007.

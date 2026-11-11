@@ -1,0 +1,5 @@
+AtlasLoot v1.04.000
+
+- Adds a real Wishlist Library to the standalone configuration GUI.
+- Add Wishlist and Wishlist Transfer are available from the library header.
+- Browse Current Character, All Own Lists, or Shared Lists.

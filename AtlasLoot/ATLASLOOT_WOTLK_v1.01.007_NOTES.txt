@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.01.007 - Wishlist Transfer dropdown interaction fix
+
+- Fixed character entries in Wishlist Transfer dropdowns intermittently appearing grey and becoming unclickable.
+- Removed transfer-specific post-open Dewdrop frame-level promotion.
+- Dewdrop already uses the fork-wide TOOLTIP strata/high base-level fix, so the extra promotion was redundant and could place newly-created row buttons beneath the parent menu/background on WoW 3.3.5a.
+- No wishlist transfer data/copy logic changed.

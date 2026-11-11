@@ -1,0 +1,5 @@
+AtlasLoot v2.02.03
+
+- Added support for AtlasTempestKeep.
+- Added drop locations for most Dungeon Set 3 pieces.
+- Added High King Maulgar in Gruul's Lair.

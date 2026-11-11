@@ -1,0 +1,22 @@
+AtlasLoot WotLK 3.3.5a fork v1.07.000
+
+Standalone Wishlist Transfer redesign
+
+- Removes the old floating Wishlist Transfer panel completely.
+- Removes its custom popup/dropdown layer completely.
+- Transfer now opens as a full workspace inside the standalone Wishlist window.
+- Source and destination characters use inline selectable lists with mouse-wheel scrolling and plain up/down controls.
+- Source Wishlist selection is inline; no Dewdrop/UIDropDownMenu/click-catcher is used.
+- Transfer scope, copy contents, and name-conflict behavior use segmented controls matching the standalone AtlasLoot UI.
+- Adds a live transfer preview with conflict/copy/replace/skip/item counts.
+- Preview can be printed to chat without changing data.
+- Transfer execution continues to use the existing realm-aware transfer engine and SavedVariables.
+- The Transfer workspace inherits the resizable Wishlist frame and its drag-performance handling.
+- Legacy Wishlist/config Transfer entry points now route into the new standalone workspace.
+
+Design direction follows the already established reference scan:
+- ElvUI-style dark shell and accent selection states.
+- Skinner-style grouped framed sections and restrained gradients.
+- kgPanels-style panel hierarchy and inline configuration organization.
+
+Based on v1.06.001.

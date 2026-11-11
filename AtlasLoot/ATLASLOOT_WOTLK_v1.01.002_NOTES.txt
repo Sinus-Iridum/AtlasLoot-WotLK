@@ -1,0 +1,7 @@
+AtlasLoot WotLK 3.3.5a v1.01.002 - wishlist menu brightness fix
+
+- Reduced the Wishlist Menu popup backdrop opacity so it no longer heavily darkens the AtlasLoot wishlist page behind it.
+- The menu remains black/transparent, but is much lighter than v1.01.001.
+- Wishlist Transfer now closes the menu before opening the transfer panel.
+- The Wishlist Menu also closes automatically when the Wishlist options page is hidden.
+- Full package build: includes AtlasLoot, AtlasLootFu, and all AtlasLoot module folders.

@@ -1,0 +1,4 @@
+AtlasLoot v4.06.00
+
+- Added new TCG loot from "Hunt of Illidan".
+- Updated Midsummer Fire Festival section, including Lord Ahune.

@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.01.004
+
+- Reworked the Wishlist Menu popup background after the previous readability fix made it too flat/black.
+- Removed the extra solid black overlay texture.
+- Uses Blizzard dialog-frame background/border so the menu is opaque enough to read but still visually styled instead of a plain black block.
+- No wishlist logic, dropdown, or tooltip tracker changes.

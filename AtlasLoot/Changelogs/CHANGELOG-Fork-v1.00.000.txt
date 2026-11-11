@@ -1,0 +1,5 @@
+AtlasLoot v1.00.000
+
+- Adds a Wishlist Transfer panel from AtlasLoot > Wishlist options.
+- Supports source character and destination character selection.
+- Supports copying all wishlists or one selected wishlist.

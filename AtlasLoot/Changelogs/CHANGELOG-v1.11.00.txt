@@ -1,0 +1,3 @@
+AtlasLoot v1.11.00
+
+- Updated French and German Translations.

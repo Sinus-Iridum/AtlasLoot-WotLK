@@ -1,0 +1,4 @@
+AtlasLoot v1.16.00
+
+- Added BRD Houndmaster.
+- Fixed some dodgy MC colouring.

@@ -1,0 +1,5 @@
+AtlasLoot v1.03.000
+
+- Adds a new self-contained AtlasLoot configuration window with a dark framed theme,.
+- Adds small Filter and Wishlist helper APIs so the standalone GUI reuses existing.
+- The original Blizzard Interface Options pages remain registered and unchanged.

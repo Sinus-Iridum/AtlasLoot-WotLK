@@ -1,0 +1,20 @@
+AtlasLoot WotLK 3.3.5a v1.01.006 - bugfix cleanup
+
+Hotfix/cleanup release based on the accepted v1.01.005 fork.
+
+Fixed:
+- Named-wishlist item lookup no longer aborts at the first non-matching wishlist.
+- Creating a wishlist with no icon selected now succeeds on the first click and uses the default question-mark icon.
+- Partial Search now treats the search text literally instead of as a Lua pattern.
+- Search and Wishlist pagination now stay on page 1 for empty result sets instead of entering page 0.
+- Filter options resize cache now updates after a resize instead of repeating SetWidth/SetHeight every frame.
+- Removed the obsolete hidden large Wishlist popup and its unused controls; the accepted compact Dewdrop menu remains.
+- Removed an unused Wishlist helper left from the popup transition.
+- Localized several temporary variables that previously leaked into the global namespace.
+
+Not changed in this hotfix:
+- Wishlist SavedVariables structure / realm naming.
+- Wishlist frame pooling/reuse.
+- Tooltip membership indexing/cache.
+- Shared-wishlist protocol/validation.
+- Manual wishlist-order storage architecture.

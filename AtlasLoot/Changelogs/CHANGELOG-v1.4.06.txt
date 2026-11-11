@@ -1,0 +1,5 @@
+AtlasLoot v1.4.06
+
+- Added AQ40 Trash drops.
+- Added ZG Shared drops (Primal Hakkari Stuff).
+- Added AQ20 Class Books.

@@ -1,0 +1,3 @@
+AtlasLoot v1.12.06
+
+- Added Traditional Chinese support.

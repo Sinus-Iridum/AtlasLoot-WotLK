@@ -1,0 +1,4 @@
+AtlasLoot v5.06.02
+
+- Fixed sorting bug with the loot filter.
+- Fixed adding items to wishlist from search results.

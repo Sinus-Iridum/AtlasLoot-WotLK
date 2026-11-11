@@ -1,0 +1,4 @@
+AtlasLoot v5.08.08
+
+- Added Emblem of Frost Rewards (only on PTR).
+- Added Tier 10 Sets (only on PTR).

@@ -1,0 +1,3 @@
+AtlasLoot v1.15.07
+
+- Added BRD Princess.

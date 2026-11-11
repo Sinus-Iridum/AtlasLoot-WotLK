@@ -1,0 +1,4 @@
+AtlasLoot v5.10.00
+
+- Added Arena Season 8 items.
+- Added Lich King loot.

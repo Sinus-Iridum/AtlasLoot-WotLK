@@ -1,0 +1,5 @@
+AtlasLoot v1.2.08
+
+- Fixed problem with Garr.
+- Added drop rates to Blackwing Lair.
+- Added Blackwing Lair Trash Mobs epic drops.

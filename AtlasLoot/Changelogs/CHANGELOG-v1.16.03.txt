@@ -1,0 +1,5 @@
+AtlasLoot v1.16.03
+
+- Added ZG NR Enchant.
+- Added Ribbly Screwspigot.
+- Added Rockshard Pellets and Murloc Skin Bag.

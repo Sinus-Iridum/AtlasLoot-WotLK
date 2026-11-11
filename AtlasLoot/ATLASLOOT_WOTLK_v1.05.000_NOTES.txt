@@ -1,0 +1,9 @@
+AtlasLoot WotLK fork v1.05.000 - Standalone Wishlist Panel
+
+- Added a dedicated large Wishlist workspace, separate from the compact config page.
+- Added /alw (previously unused) to open/close the Wishlist panel directly.
+- Added /al wishlist and /al wish aliases.
+- Added Open Wishlist Panel buttons to both the standalone Wishlist config page and the legacy Wishlist options tab.
+- Added Current / All Own / Shared list switching, large item browsing, default/edit/send/delete controls, add/transfer shortcuts, per-item source jumps, and per-item removal.
+- Uses the existing realm-aware Wishlist SavedVariables and APIs; no duplicate database.
+- Based on accepted v1.04.001.

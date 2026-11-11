@@ -1,0 +1,5 @@
+AtlasLoot v5.03.01
+
+- Updated wishlist code to deal with 25 Man loot better.
+- Added WotLK Tailoring.
+- Added a 'Help' panel in the options screen with how to use various features.

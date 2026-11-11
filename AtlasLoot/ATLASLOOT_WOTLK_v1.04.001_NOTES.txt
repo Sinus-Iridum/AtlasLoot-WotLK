@@ -1,0 +1,8 @@
+AtlasLoot WotLK 3.3.5a fork v1.04.001
+
+Hotfix: standalone Wishlist Library scrollbar
+
+- Fixes a WoW 3.3.5a UIPanelScrollFrameTemplate error when opening the standalone Wishlist page.
+- The Blizzard template requires a globally named ScrollFrame because its internal OnLoad/OnMouseWheel scripts concatenate the frame name.
+- The Wishlist Library scroll frame is now named AtlasLootStandaloneWishlistScrollFrame.
+- No Wishlist data, migration, ordering, tooltip cache, sharing, or Dewdrop behavior was changed.

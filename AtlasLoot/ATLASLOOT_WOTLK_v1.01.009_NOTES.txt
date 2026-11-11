@@ -1,0 +1,9 @@
+AtlasLoot WotLK 3.3.5a fork v1.01.009
+
+Wishlist / Dewdrop menu layering stabilization:
+- Keeps Dewdrop level frames parented directly to UIParent instead of transient fullscreen UI panels.
+- Reasserts TOOLTIP strata and high frame levels after menu population/positioning.
+- Re-promotes the open level for the first few rendered frames so InterfaceOptions/scrollframe children cannot intermittently cover menu rows.
+- Intended to fix menu rows that appear grey/unresponsive until the dropdown is closed and reopened.
+
+No wishlist data format or saved-variable changes.

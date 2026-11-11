@@ -1,0 +1,4 @@
+AtlasLoot v3.01.02
+
+- Fixed a bug where searching was not case insensitive if the item was unsafe.
+- Updated PvP item prices.

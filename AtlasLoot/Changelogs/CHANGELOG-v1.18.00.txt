@@ -1,0 +1,5 @@
+AtlasLoot v1.18.00
+
+- Added Death Knight Darkreaver to Scholo.
+- Added Lord Hel'nurath to DMW.
+- Fixed major XML bug.

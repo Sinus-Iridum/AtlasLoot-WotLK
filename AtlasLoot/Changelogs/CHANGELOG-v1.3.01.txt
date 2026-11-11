@@ -1,0 +1,3 @@
+AtlasLoot v1.3.01
+
+- Fixed bug where atlasloot was highjacking the /atlas command.

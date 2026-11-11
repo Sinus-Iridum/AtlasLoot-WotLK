@@ -1,0 +1,3 @@
+AtlasLoot v3.00.01
+
+- Updated for Atlas 1.9.1.

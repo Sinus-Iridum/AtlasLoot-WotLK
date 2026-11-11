@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.00.002 - Dewdrop menu click/strata stabilizer
+
+- Promotes AtlasLoot's bundled Dewdrop dropdown menus from FULLSCREEN_DIALOG to TOOLTIP strata.
+- Raises Dewdrop menu frame levels so transparent tooltip/wishlist/addon overlay frames are less likely to cover menu rows.
+- Applies the same strata bump to the Wishlist Transfer dropdown levels.
+- Intended to fix intermittent dropdown rows appearing unresponsive, grey/non-hovered, or needing repeated clicks.

@@ -1,0 +1,5 @@
+AtlasLoot v1.13.01
+
+- Updated Traditional Chinese and Korean translations.
+- Fix to boss names having the first couple of letters cut off in the German
+  translation.

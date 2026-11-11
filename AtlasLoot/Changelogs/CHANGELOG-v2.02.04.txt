@@ -1,0 +1,3 @@
+AtlasLoot v2.02.04
+
+- Added a Tabard section.

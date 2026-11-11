@@ -1,0 +1,5 @@
+AtlasLoot v2.00.00
+
+- Updated for Atlas 1.8.5.
+- Updated for WoW 2.0.
+- Added Ramparts, Blood Furnace, Slave Pens and Underbog loot tables.

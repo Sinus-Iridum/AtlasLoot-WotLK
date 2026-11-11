@@ -1,0 +1,5 @@
+AtlasLoot v4.04.01
+
+- Fixed the Atlas/Titan integration issue.
+- Added new TBC set (The Fists of Fury).
+- Fixed the LBRS extra buttons.

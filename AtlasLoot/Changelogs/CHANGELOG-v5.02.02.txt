@@ -1,0 +1,4 @@
+AtlasLoot v5.02.02
+
+- Fixed a bug causing the 10 man/25 man toggle button to have the wrong text.
+- Added WotLK Enchanting recipes.

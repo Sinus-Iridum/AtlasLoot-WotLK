@@ -1,0 +1,4 @@
+AtlasLoot v3.00.05
+
+- Fixed a bug with the Terokkar Forest PvP loot table.
+- Removed obsolete data.

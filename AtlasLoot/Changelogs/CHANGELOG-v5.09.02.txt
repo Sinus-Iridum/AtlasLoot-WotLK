@@ -1,0 +1,4 @@
+AtlasLoot v5.09.02
+
+- Added Icecrown Citadel raid loot.
+- Added Wishlist API (see forums).

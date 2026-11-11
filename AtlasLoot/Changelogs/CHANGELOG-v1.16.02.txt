@@ -1,0 +1,3 @@
+AtlasLoot v1.16.02
+
+- Fixed a number of typos.

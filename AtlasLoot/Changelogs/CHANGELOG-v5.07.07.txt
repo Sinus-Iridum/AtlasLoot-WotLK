@@ -1,0 +1,5 @@
+AtlasLoot v5.07.07
+
+- Added Cooking Daily rewards.
+- Added Fishing Daily rewards.
+- Added Patch 3.2 Wintergrasp items.

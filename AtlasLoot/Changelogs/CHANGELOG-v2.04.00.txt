@@ -1,0 +1,4 @@
+AtlasLoot v2.04.00
+
+- Support for Atlas 1.9.
+- Added Pre-60 Sets to the collections menu (with help from Celellach).

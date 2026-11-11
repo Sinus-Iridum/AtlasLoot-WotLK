@@ -1,0 +1,7 @@
+AtlasLoot v1.01.001
+
+- Moved wishlist option checkboxes and action buttons into a single popup menu opened
+  by "Wishlist Menu".
+- Moved Add Wishlist, Wishlist Transfer, Show all/own/shared Wishlists, and behavior
+  toggles into the menu.
+- Added hover tooltips explaining each menu control.

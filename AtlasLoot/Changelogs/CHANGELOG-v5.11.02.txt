@@ -1,0 +1,4 @@
+AtlasLoot v5.11.02
+
+- Added New TCG loot.
+- Updated Lord Ahune loot.

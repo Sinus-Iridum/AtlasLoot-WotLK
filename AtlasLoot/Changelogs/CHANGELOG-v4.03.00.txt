@@ -1,0 +1,3 @@
+AtlasLoot v4.03.00
+
+- Added the 'WishList'.

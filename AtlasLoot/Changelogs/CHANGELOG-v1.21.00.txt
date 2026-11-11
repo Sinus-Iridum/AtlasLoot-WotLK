@@ -1,0 +1,5 @@
+AtlasLoot v1.21.00
+
+- Fixed bug in Sunken Temple.
+- Added Plugger to the Grim Guzzler.
+- Added new User Interface.

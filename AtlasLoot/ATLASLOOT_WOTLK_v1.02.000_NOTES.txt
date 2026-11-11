@@ -1,0 +1,41 @@
+AtlasLoot WotLK 3.3.5a fork v1.02.000
+
+Maintenance overhaul based on the accepted v1.01.009 build.
+
+Wishlist architecture and performance:
+- Reuses/pools Wishlist option rows instead of creating new frames on every refresh.
+- Removes per-frame polling from the default-Wishlist checkboxes; state is refreshed only when needed.
+- Adds a lazy itemID -> wishlist membership index for regular item-tooltip tracking.
+- Invalidates the index on own-wishlist item/list mutations and rebuilds it from SavedVariables when needed.
+- Makes wishlist renumbering/order normalization deterministic and numeric-order safe.
+- Expands Wishlist scroll-child height to match the actual row count.
+
+SavedVariables / character identity:
+- Uses Name-Realm keys for the current character when realm information is available.
+- Includes an idempotent migration for the current character's legacy plain-name Own/Options data.
+- Migrates the current character's default-Wishlist markers without deleting wishlist contents.
+- If both legacy and realm-aware containers exist, legacy lists are appended instead of overwriting either set.
+- Other legacy characters migrate when that character is logged in, because old plain-name data contains no reliable realm field.
+
+Wishlist sharing hardening:
+- Validates and sanitizes received wishlist payloads before saving them.
+- Rejects malformed/oversized payloads, nested/invalid item fields, invalid item IDs, and excessive item counts.
+- Restores the existing receive-side spam limiter.
+- Requires a recent user-approved share request before accepting a serialized wishlist payload.
+
+Wishlist UI cleanup:
+- Fixes the icon chooser scroll-child height so generated icons are actually scrollable.
+- Prevents Show More Icons from creating the same controls repeatedly.
+- Uses pooled row controls for delete/edit/share/reorder/default operations.
+- Hides the Share action for received/shared rows instead of allowing an invalid Own-list lookup.
+- Preserves a list's default-state table when renaming/editing an own wishlist.
+- Uses ASCII tooltip separators for maximum 3.3.5a font compatibility.
+- Removes obsolete release-note TXT entries from AtlasLoot.toc while keeping the note files in the package.
+
+Compatibility metadata:
+- Standard Version remains the verified upstream v5.11.04.
+- Fork version is stored in X-Fork-Version / X-AtlasLootBuild as v1.02.000.
+- Original Interface 30300 and author Hegarol remain unchanged.
+
+Not part of this release:
+- Broad translation/localization rewriting. Existing locale fallback behavior is left intact to avoid unrelated content changes.

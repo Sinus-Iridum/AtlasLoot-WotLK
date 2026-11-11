@@ -1,0 +1,6 @@
+AtlasLoot WotLK 3.3.5a v1.00.003 - toggle default wishlist
+
+- The wishlist default checkbox now behaves like a true toggle.
+- Clicking a non-default wishlist still marks it as default and clears the other defaults.
+- Clicking the currently-default wishlist again clears it, leaving no selected default wishlist.
+- No visual/layout/dropdown behavior changed in this hotfix.

@@ -1,0 +1,5 @@
+AtlasLoot v1.05.000
+
+- Added a dedicated large Wishlist workspace, separate from the compact config page.
+- Added /alw (previously unused) to open/close the Wishlist panel directly.
+- Added /al wishlist and /al wish aliases.

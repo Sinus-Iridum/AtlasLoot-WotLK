@@ -1,0 +1,6 @@
+AtlasLoot v5.02.07
+
+- Added Vault of Archavon (Under WotLK instances in loot browser, PvP Rewards in
+  Atlas).
+- Updated Gluth loot tables.
+- Added Deadly Gladiator's Necklaces, Cloaks, and Rings.

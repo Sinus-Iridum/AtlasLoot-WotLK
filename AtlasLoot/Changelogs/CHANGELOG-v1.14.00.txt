@@ -1,0 +1,4 @@
+AtlasLoot v1.14.00
+
+- Added Alterac Valley Rep Rewards and Arathi Basin Rep Rewards (lvl60).
+- Added Stubs for Naxxramas loot using all the test server data I could find.

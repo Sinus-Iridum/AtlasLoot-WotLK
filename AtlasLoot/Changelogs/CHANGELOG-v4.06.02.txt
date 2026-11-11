@@ -1,0 +1,5 @@
+AtlasLoot v4.06.02
+
+- Removed Atlas 1.11 compatibility.
+- Fixed bug with Badge of Justice rewards.
+- Fixed bug with prices not showing in the wishlist.

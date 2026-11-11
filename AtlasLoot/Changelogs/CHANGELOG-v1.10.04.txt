@@ -1,0 +1,5 @@
+AtlasLoot v1.10.04
+
+- Fixed Options screen bug regarding optional dependancies being removed.
+- Fixed MC Random Boss Items.
+- Updated German translation (thanks Asurn).

@@ -1,0 +1,3 @@
+AtlasLoot v1.6.06
+
+- Fixed bug with boss names not displaying properly.

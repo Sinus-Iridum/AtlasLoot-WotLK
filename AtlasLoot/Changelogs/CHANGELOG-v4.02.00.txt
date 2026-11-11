@@ -1,0 +1,6 @@
+AtlasLoot v4.02.00
+
+- Updated for Patch 2.3.
+- Updated for Atlas 1.10.3.
+- Added an option to automatically query the server for items instead of having
+  right-click them all.

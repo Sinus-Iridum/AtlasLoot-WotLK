@@ -1,0 +1,4 @@
+AtlasLoot v5.08.00
+
+- Added missing Tankard of Terror.
+- Updated crafting for Patch 3.2.2.

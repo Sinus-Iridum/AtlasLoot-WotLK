@@ -1,0 +1,3 @@
+AtlasLoot v1.12.01
+
+- Added details to ZG item sets.

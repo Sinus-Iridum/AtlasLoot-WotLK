@@ -1,0 +1,4 @@
+AtlasLoot v4.05.00
+
+- Added translations for all items.
+- Added M'uru loot table.

@@ -1,0 +1,7 @@
+AtlasLoot v1.01.009
+
+- Keeps Dewdrop level frames parented directly to UIParent instead of transient
+  fullscreen UI panels.
+- Reasserts TOOLTIP strata and high frame levels after menu population/positioning.
+- Re-promotes the open level for the first few rendered frames so
+  InterfaceOptions/scrollframe children cannot intermittently cover menu rows.

@@ -1,0 +1,7 @@
+AtlasLoot v1.01.005
+
+- Replaced the large custom Wishlist Menu popup panel with a compact Dewdrop dropdown
+  opened from the Wishlist Menu button.
+- Keeps the Wishlist tab clean without drawing a large semi-transparent/black panel
+  over the list.
+- Preserves hover descriptions through Dewdrop tooltipTitle/tooltipText entries.

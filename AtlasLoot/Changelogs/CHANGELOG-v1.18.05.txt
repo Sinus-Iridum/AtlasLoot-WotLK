@@ -1,0 +1,4 @@
+AtlasLoot v1.18.05
+
+- Fixed a Zevrim Thornhoof typo.
+- Added the recipes Lieutenant General Andorov sells.

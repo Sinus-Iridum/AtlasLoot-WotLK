@@ -1,0 +1,5 @@
+AtlasLoot v2.02.05
+
+- Support for AtlasCoT.
+- Fixed the Priest T4 loot table.
+- Updated the Violet Eye rep rewards.

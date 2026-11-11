@@ -1,0 +1,3 @@
+AtlasLoot v1.12.03
+
+- Fixed minor xml oversight.

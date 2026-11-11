@@ -1,0 +1,4 @@
+AtlasLoot v1.12.07
+
+- Updated Simplified Chinese translation.
+- Fixed a number of typos in the English translation.

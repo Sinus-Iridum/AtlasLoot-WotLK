@@ -1,0 +1,5 @@
+AtlasLoot v5.04.01
+
+- Fixed comparison tooltip bug.
+- Fixed Vault of Archavon bug.
+- Fixed loot module toc numbers.

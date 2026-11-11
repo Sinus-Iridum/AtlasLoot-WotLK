@@ -1,0 +1,6 @@
+AtlasLoot v2.03.00
+
+- Support for AtlasExtras.
+- Added search function (see 'Using AtlasLoot Search.txt' for limitation, etc).
+- Changed the way the minimap button is shown and hidden in an attempt to throw off
+  addons that 'latch on' to the button and keep it shown.

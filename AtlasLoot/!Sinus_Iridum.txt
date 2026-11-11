@@ -1,0 +1,834 @@
+AtlasLoot for WoW 3.3.5a
+Maintainer: Sinus_Iridum
+GitHub profile: https://github.com/Sinus-Iridum
+Project page: https://github.com/Sinus-Iridum/AtlasLoot-WotLK
+
+v1.07.001
+- Added the full release history and the missing per-version changelogs.
+- Updated the release version and maintainer links.
+
+v1.07.000
+- Moved wishlist transfers into the wishlist workspace and added a preview for copies,
+  replacements, skips, and conflicts.
+
+v1.06.001
+- Replaces the Wishlist Transfer panel's Dewdrop-backed selectors with a
+  self-contained popup list so no invisible full-screen click catcher can lock the
+  transfer window.
+- Transfer window now uses normal DIALOG layering, explicit X/Close handling, and is
+  registered for Escape closing.
+- Transfer menu supports mouse-wheel scrolling for long character/wishlist lists.
+
+v1.06.000
+- Adds a draggable vertical splitter between the Wishlist library and item pane.
+- Adds a bottom-right resize grip for the whole standalone Wishlist window.
+- Adds sensible minimum window/pane sizes so controls cannot collapse into each other.
+
+v1.05.000
+- Added a dedicated large Wishlist workspace, separate from the compact config page.
+- Added /alw (previously unused) to open/close the Wishlist panel directly.
+- Added /al wishlist and /al wish aliases.
+
+v1.04.001
+- Fixes a WoW 3.3.5a UIPanelScrollFrameTemplate error when opening the standalone
+  Wishlist page.
+- The Blizzard template requires a globally named ScrollFrame because its internal
+  OnLoad/OnMouseWheel scripts concatenate the frame name.
+- The Wishlist Library scroll frame is now named
+  AtlasLootStandaloneWishlistScrollFrame.
+
+v1.04.000
+- Adds a real Wishlist Library to the standalone configuration GUI.
+- Add Wishlist and Wishlist Transfer are available from the library header.
+- Browse Current Character, All Own Lists, or Shared Lists.
+
+v1.03.000
+- Adds a new self-contained AtlasLoot configuration window with a dark framed theme,.
+- Adds small Filter and Wishlist helper APIs so the standalone GUI reuses existing.
+- The original Blizzard Interface Options pages remain registered and unchanged.
+
+v1.02.001
+- Loot tables, set pages, item navigation and Search could error in Core/AtlasLoot.lua
+  while checking whether wishlist marking was enabled.
+- The old display path still looked up AtlasLootWishList["Options"] by
+  UnitName("player"), while v1.02.000 migrated those options to Name-Realm keys.
+- Wishlist marking now resolves the realm-aware key first, falls back to the legacy
+  short-name key when needed, and safely handles a missing options table.
+
+v1.02.000
+- Removes per-frame polling from the default-Wishlist checkboxes; state is refreshed
+  only when needed.
+- Adds a lazy itemID -> wishlist membership index for regular item-tooltip tracking.
+- Restores the existing receive-side spam limiter.
+
+v1.01.009
+- Keeps Dewdrop level frames parented directly to UIParent instead of transient
+  fullscreen UI panels.
+- Reasserts TOOLTIP strata and high frame levels after menu population/positioning.
+- Re-promotes the open level for the first few rendered frames so
+  InterfaceOptions/scrollframe children cannot intermittently cover menu rows.
+
+v1.01.008
+- Fixes intermittent greyed/unresponsive entries in the compact Wishlist Menu after
+  toggling dependent options.
+- Removed manual Dewdrop Refresh(1) calls from menu callbacks.
+- No SavedVariables format changes.
+
+v1.01.007
+- Fixed character entries in Wishlist Transfer dropdowns intermittently appearing grey
+  and becoming unclickable.
+- Removed transfer-specific post-open Dewdrop frame-level promotion.
+- Dewdrop already uses the fork-wide TOOLTIP strata/high base-level fix, so the extra
+  promotion was redundant and could place newly-created row buttons beneath the parent
+  menu/background on WoW 3.3.5a.
+
+v1.01.006
+- Removed the obsolete hidden large Wishlist popup and its unused controls; the
+  accepted compact Dewdrop menu remains.
+- Removed an unused Wishlist helper left from the popup transition.
+- Named-wishlist item lookup no longer aborts at the first non-matching wishlist.
+
+v1.01.005
+- Replaced the large custom Wishlist Menu popup panel with a compact Dewdrop dropdown
+  opened from the Wishlist Menu button.
+- Keeps the Wishlist tab clean without drawing a large semi-transparent/black panel
+  over the list.
+- Preserves hover descriptions through Dewdrop tooltipTitle/tooltipText entries.
+
+v1.01.004
+- Removed the extra solid black overlay texture.
+- Reworked the Wishlist Menu popup background after the previous readability fix made
+  it too flat/black.
+- Uses Blizzard dialog-frame background/border so the menu is opaque enough to read
+  but still visually styled instead of a plain black block.
+
+v1.01.003
+- Added a solid black menu interior texture behind the menu controls.
+- Reworked Wishlist Menu popup background so it is no longer overly transparent.
+- Packed as the full AtlasLoot package, including all module folders.
+
+v1.01.002
+- Reduced the Wishlist Menu popup backdrop opacity so it no longer heavily darkens the
+  AtlasLoot wishlist page behind it.
+- The menu remains black/transparent, but is much lighter than v1.01.001.
+- Wishlist Transfer now closes the menu before opening the transfer panel.
+
+v1.01.001
+- Moved wishlist option checkboxes and action buttons into a single popup menu opened
+  by "Wishlist Menu".
+- Moved Add Wishlist, Wishlist Transfer, Show all/own/shared Wishlists, and behavior
+  toggles into the menu.
+- Added hover tooltips explaining each menu control.
+
+v1.01.000
+- Adds wishlist tracker notes to regular item tooltips.
+- Adds a Wishlist option checkbox: Show Wishlist notes on item tooltips.
+- Hovering an item can now show lines like:.
+
+v1.00.003
+- The wishlist default checkbox now behaves like a true toggle.
+- Clicking a non-default wishlist still marks it as default and clears the other
+  defaults.
+- Clicking the currently-default wishlist again clears it, leaving no selected default
+  wishlist.
+
+v1.00.002
+- Promotes AtlasLoot's bundled Dewdrop dropdown menus from FULLSCREEN_DIALOG to
+  TOOLTIP strata.
+- Raises Dewdrop menu frame levels so transparent tooltip/wishlist/addon overlay
+  frames are less likely to cover menu rows.
+- Applies the same strata bump to the Wishlist Transfer dropdown levels.
+
+v1.00.001
+- Changed the Interface Options button text from "Wishlist Transfer..." to "Wishlist
+  Transfer".
+- Changed the Wishlist Transfer popup background to explicit black transparent
+  styling.
+- Moved the transfer popup off TOOLTIP strata so Dewdrop dropdown menus render above
+  it and remain clickable.
+
+v1.00.000
+- Adds a Wishlist Transfer panel from AtlasLoot > Wishlist options.
+- Supports source character and destination character selection.
+- Supports copying all wishlists or one selected wishlist.
+
+v5.11.04
+- Added support for Atlas 1.17.0.
+
+v5.11.03
+- Added Ruby Sanctum Heroic loot.
+
+v5.11.02
+- Added New TCG loot.
+- Updated Lord Ahune loot.
+
+v5.11.01
+- Release details unavailable.
+
+v5.11.00
+- Added Ruby Sanctum Normal loot.
+- Added New TCG loot.
+- Added support for upcoming Atlas 1.16.1.
+
+v5.10.01
+- Release details unavailable.
+
+v5.10.00
+- Added Arena Season 8 items.
+- Added Lich King loot.
+
+v5.09.05
+- Fixed the heroic toggle.
+
+v5.09.04
+- Added remaining ICC loot (Normal Mode).
+- Added Heroic ICC loot.
+- Added support for upcoming Atlas 1.16.0.
+
+v5.09.03
+- Added The Plagueworks raid loot.
+
+v5.09.02
+- Added Icecrown Citadel raid loot.
+- Added Wishlist API (see forums).
+
+v5.09.01
+- Release details unavailable.
+
+v5.09.00
+- Updated for Patch 3.3.
+- Added Icecrown Citadel Lower Spire (Normal Mode).
+- Added The Forge of Souls.
+
+v5.08.10
+- Release details unavailable.
+
+v5.08.09
+- Release details unavailable.
+
+v5.08.08
+- Added Emblem of Frost Rewards (only on PTR).
+- Added Tier 10 Sets (only on PTR).
+
+v5.08.07
+- Added links to Tier 9 sets and PvP Sets in Emblem sections as appropriate.
+- Fixed a bug due to changes to Babble-Boss.
+
+v5.08.06
+- Updated Hallow's End Headless Horseman loot.
+
+v5.08.05
+- Fixed <- and -> navigation for Ulduar.
+- Added the new Scourgewar trading card game in-game items.
+
+v5.08.04
+- Fixed a bug where the loot filter was breaking heroic mode loot.
+
+v5.08.03
+- Fixed a bug with default loot table causing errors with a 'fresh' AL install.
+
+v5.08.02
+- Moved T2 Helms to Nefarian.
+- Fixed bug where selection of default wishlist was not preserved.
+
+v5.08.01
+- Fixed Argent Confessor Bug.
+
+v5.08.00
+- Added missing Tankard of Terror.
+- Updated crafting for Patch 3.2.2.
+
+v5.07.07
+- Added Cooking Daily rewards.
+- Added Fishing Daily rewards.
+- Added Patch 3.2 Wintergrasp items.
+
+v5.07.06
+- Release details unavailable.
+
+v5.07.05
+- Added New Mounts, Pets and Tabards.
+- Added 25 Man Trial of the Crusader loot.
+- Updated Argent Tournament.
+
+v5.07.04
+- Release details unavailable.
+
+v5.07.03
+- Added New Dungeon : Trial of the Crusader, 10 Man Alliance Loot (thanks ThyrelR).
+
+v5.07.02
+- Added New Dungeon: Trial of the Champion.
+- Added Patch 3.2 Crafted items.
+- Removed all references to BabbleClass.
+
+v5.07.01
+- Fixed the back to front Druid sets.
+
+v5.07.00
+- Fixed deleting shared wishlists.
+- Fixed editing shared wishlists.
+
+v5.06.02
+- Fixed sorting bug with the loot filter.
+- Fixed adding items to wishlist from search results.
+
+v5.06.01
+- Release details unavailable.
+
+v5.06.00
+- Release details unavailable.
+
+v5.05.01
+- Added an option to switch between new and old visual styles for the loot browser.
+- Added the option to treat crafted items as crafting spells or as items.
+
+v5.05.00
+- Fixed bug with the 'Help' options panel.
+
+v5.04.03
+- Added missing Emblem of Valour relics.
+- Added gear for Arena Season 6.
+- Updated PvP Prices.
+
+v5.04.02
+- Fixed a bug with Atlas 1.13 and Atlas 1.14 layouts getting confused.
+
+v5.04.01
+- Fixed comparison tooltip bug.
+- Fixed Vault of Archavon bug.
+- Fixed loot module toc numbers.
+
+v5.04.00
+- Added New Event: The Argent Tournament.
+- Added Tier 8 (Ulduar) Sets.
+- Added Cooking to 450 skill, all professions updated for Patch 3.1.
+
+v5.03.03
+- Added New Wintergrasp items from Patch 3.0.8.
+- Added New Venture Bay Sigils.
+- Updated Engineering for WotLK.
+
+v5.03.02
+- Release details unavailable.
+
+v5.03.01
+- Updated wishlist code to deal with 25 Man loot better.
+- Added WotLK Tailoring.
+- Added a 'Help' panel in the options screen with how to use various features.
+
+v5.02.07
+- Added Vault of Archavon (Under WotLK instances in loot browser, PvP Rewards in
+  Atlas).
+- Updated Gluth loot tables.
+- Added Deadly Gladiator's Necklaces, Cloaks, and Rings.
+
+v5.02.06
+- Fixed a bug in LibAboutPanel implementation.
+
+v5.02.05
+- Added support for LibAboutPanel.
+
+v5.02.04
+- Release details unavailable.
+
+v5.02.03
+- Added new sets: Raine's Revenge and The Fists of Fury.
+- Added Winterfin Retreat as a new Wrath Faction.
+
+v5.02.02
+- Fixed a bug causing the 10 man/25 man toggle button to have the wrong text.
+- Added WotLK Enchanting recipes.
+
+v5.02.01
+- Added WotLK Alchemy and Leatherworking recipes.
+- Updated Inscription.
+- Added the Horde Expedition and the Alliance Vanguard rep factions.
+
+v5.02.00
+- Added loot for 'Utgarde Keep'.
+- Added loot for 'The Nexus'.
+- Added loot for 'Azjol-Nerub'.
+
+v5.01.04
+- Release details unavailable.
+
+v5.01.03
+- Fixed T7 Paladin sets.
+- Removed the basic minimap button.
+
+v5.01.02
+- Release details unavailable.
+
+v5.01.01
+- Fixed the package.
+
+v5.01.00
+- Release details unavailable.
+
+v5.00.02
+- Fixed a bug with Tier4/5/6 Sets being scrambled up.
+- Fixed a bug with searching.
+- Fixed a bug for displaying drop rates.
+
+v5.00.01
+- Updated for Atlas 1.12.2.
+
+v5.00.00
+- Release details unavailable.
+
+v4.06.03
+- Release details unavailable.
+
+v4.06.02
+- Removed Atlas 1.11 compatibility.
+- Fixed bug with Badge of Justice rewards.
+- Fixed bug with prices not showing in the wishlist.
+
+v4.06.01
+- Updated Brewfest section.
+- Added loot table for Coren Direbrew (Brewfest).
+- Added Don Carlos loot table.
+
+v4.06.00
+- Added new TCG loot from "Hunt of Illidan".
+- Updated Midsummer Fire Festival section, including Lord Ahune.
+
+v4.05.00
+- Added translations for all items.
+- Added M'uru loot table.
+
+v4.04.01
+- Fixed the Atlas/Titan integration issue.
+- Added new TBC set (The Fists of Fury).
+- Fixed the LBRS extra buttons.
+
+v4.04.00
+- Updated for Patch 2.4.
+- Updated for Atlas 1.11.0.
+- Added Sunwell Plateau loot.
+
+v4.03.00
+- Added the 'WishList'.
+
+v4.02.01
+- Added '/atlasloot reset' command so reset the loot page you last visited if you get
+  disconnected.
+- Added '/atlasloot options' command to open the options screen without a
+  FuBar/Minimap button.
+- Added the new Vindicator epic items.
+
+v4.02.00
+- Updated for Patch 2.3.
+- Updated for Atlas 1.10.3.
+- Added an option to automatically query the server for items instead of having
+  right-click them all.
+
+v4.01.05
+- Updated Version Check for Atlas 1.10.2.
+
+v4.01.04
+- Release details unavailable.
+
+v4.01.03
+- Release details unavailable.
+
+v4.01.02
+- Updated for Atlas 1.10.1.
+- Added BoE World Epics (thanks Lothaer!).
+
+v4.01.01
+- Release details unavailable.
+
+v4.01.00
+- Added 'World Events' section, more content there very soon.
+- Added loot to the Entrace map mobs.
+- Added the 2 centaur factions.
+
+v4.00.00
+- Release details unavailable.
+
+v3.01.04
+- Release details unavailable.
+
+v3.01.03
+- Release details unavailable.
+
+v3.01.02
+- Fixed a bug where searching was not case insensitive if the item was unsafe.
+- Updated PvP item prices.
+
+v3.01.01
+- Updated PvP and Arena items for Patch 2.1.2 (thanks for your help gandharva).
+
+v3.01.00
+- Replaced EquipCompare support with Blizzards own function (thanks to siena for
+  fasttracking this).
+- Updated for changes to Babble-Tradeskill.
+- Fixed a bug in the BFD loot tables.
+
+v3.00.09
+- Fixed bug in search function.
+
+v3.00.08
+- Release details unavailable.
+
+v3.00.07
+- Release details unavailable.
+
+v3.00.06
+- Release details unavailable.
+
+v3.00.05
+- Fixed a bug with the Terokkar Forest PvP loot table.
+- Removed obsolete data.
+
+v3.00.04
+- Fixes for French and Spanish.
+
+v3.00.03
+- Release details unavailable.
+
+v3.00.02
+- Release details unavailable.
+
+v3.00.01
+- Updated for Atlas 1.9.1.
+
+v3.00.00
+- Updated for WoW Patch 2.01.00.
+- Added Crafted Sets and more pre-60 sets.
+- Switched to a Dewdrop menu for the standalone loot browser.
+
+v2.04.00
+- Support for Atlas 1.9.
+- Added Pre-60 Sets to the collections menu (with help from Celellach).
+
+v2.03.04
+- Release details unavailable.
+
+v2.03.01
+- Added new LvL 70 PvP and Arena Sets for healers.
+
+v2.03.00
+- Support for AtlasExtras.
+- Added search function (see 'Using AtlasLoot Search.txt' for limitation, etc).
+- Changed the way the minimap button is shown and hidden in an attempt to throw off
+  addons that 'latch on' to the button and keep it shown.
+
+v2.02.05
+- Support for AtlasCoT.
+- Fixed the Priest T4 loot table.
+- Updated the Violet Eye rep rewards.
+
+v2.02.04
+- Added a Tabard section.
+
+v2.02.03
+- Added support for AtlasTempestKeep.
+- Added drop locations for most Dungeon Set 3 pieces.
+- Added High King Maulgar in Gruul's Lair.
+
+v2.02.02
+- Release details unavailable.
+
+v2.02.01
+- Added support for AtlasAuchindoun.
+
+v2.02.00
+- Fixed a bug with the options menu.
+
+v2.01.03
+- Updated to support the latest version of ItemSync.
+
+v2.01.02
+- Fix for the Atlas version check.
+
+v2.01.01
+- Release details unavailable.
+
+v2.01.00
+- Updated to work with Atlas 1.8.6 (still completely Alphamap compatible).
+- Added optional FuBar Support (install AtlasLootFu to use it).
+- Added Toggle button for the AtlasLoot panel.
+
+v2.00.01
+- Removed a minor Lootlink integration bug.
+
+v2.00.00
+- Updated for Atlas 1.8.5.
+- Updated for WoW 2.0.
+- Added Ramparts, Blood Furnace, Slave Pens and Underbog loot tables.
+
+v1.21.00
+- Fixed bug in Sunken Temple.
+- Added Plugger to the Grim Guzzler.
+- Added new User Interface.
+
+v1.20.01
+- Fixed chatlink bug.
+
+v1.20.00
+- Release details unavailable.
+
+v1.19.04
+- Added the option to make the loot table background opaque.
+- Added the option to show itemIDs at all times.
+- Fixed up Ring of the Earthshatterer.
+
+v1.19.03
+- Added AQ Opening quest chain to the AQ40 page.
+
+v1.19.02
+- Release details unavailable.
+
+v1.19.01
+- Added Book of Ferocious Bite V.
+- Fixed T1 BoE bug.
+- Added Rep rewards for all factions (thanks condor2k for finishing the research).
+
+v1.19.00
+- Release details unavailable.
+
+v1.18.05
+- Fixed a Zevrim Thornhoof typo.
+- Added the recipes Lieutenant General Andorov sells.
+
+v1.18.04
+- Fixed the Lootlink bug some were having.
+- Added Brood of Nozdormu Rings to the AQ40 page.
+
+v1.18.03
+- Updates for all localisations except Korean.
+
+v1.18.02
+- Updated version check for Atlas 1.8.1.
+
+v1.18.01
+- Changed (no iteminfo) to (unsafe) in the English translation as the old text was
+  confusing people.
+- Fixed Armaments and Regalia drop rates in AQ40.
+- Added error tooltip for 'unsafe' item links.
+
+v1.18.00
+- Added Death Knight Darkreaver to Scholo.
+- Added Lord Hel'nurath to DMW.
+- Fixed major XML bug.
+
+v1.17.04
+- Release details unavailable.
+
+v1.17.03
+- Added PvP, T2, T1, T0 Armour sets (thanks to Asurn for helping with data
+  assimilation).
+- Removed the default 'Boss:' prefix from headers that didn't need them.
+
+v1.17.02
+- Release details unavailable.
+
+v1.17.01
+- Fixed problem for external addons hooking into Atlasloot.
+- Fixed framestrata error appearing in FrameXML.log.
+
+v1.17.00
+- Added T3 Sets to Naxx page.
+- Added the Observer to DM North on Gordok's table.
+
+v1.16.03
+- Added ZG NR Enchant.
+- Added Ribbly Screwspigot.
+- Added Rockshard Pellets and Murloc Skin Bag.
+
+v1.16.02
+- Fixed a number of typos.
+
+v1.16.01
+- Release details unavailable.
+
+v1.16.00
+- Added BRD Houndmaster.
+- Fixed some dodgy MC colouring.
+
+v1.15.07
+- Added BRD Princess.
+
+v1.15.06
+- Updated Ouro Loot.
+- Updated Naxx Loot.
+- Added Tablet of Flame Shock VI.
+
+v1.15.05
+- Fixed Red Dragonscale Breastplate (en).
+- Added Primal Hakkari Idol.
+- Added the Polymorph: Turtle book for Mages.
+
+v1.15.04
+- Updated Simp.
+- Added new ZG drops.
+- Fixed popup bug on non-english clients.
+
+v1.15.03
+- Fixed ZF to mach Atlas v1.7.4.
+
+v1.15.02
+- Fix to match Atlas v1.7.4 UBRS changes.
+
+v1.15.01
+- Updated toc for patch 1.11.
+
+v1.15.00
+- Added Warsong Gulch Rep Rewards.
+- Added Zandalar Signets.
+- Added ZG Trash drops.
+
+v1.14.04
+- Updated French localisation.
+
+v1.14.03
+- Release details unavailable.
+
+v1.14.02
+- Release details unavailable.
+
+v1.14.01
+- Updated German, Korean, Simp.
+
+v1.14.00
+- Added Alterac Valley Rep Rewards and Arathi Basin Rep Rewards (lvl60).
+- Added Stubs for Naxxramas loot using all the test server data I could find.
+
+v1.13.01
+- Updated Traditional Chinese and Korean translations.
+- Fix to boss names having the first couple of letters cut off in the German
+  translation.
+
+v1.13.00
+- Updated German, Simp.
+- Added Dire Maul Books.
+- Moved Solekar Flamewreath to his own table (de only).
+
+v1.12.10
+- Updated French, German, Simp.
+- Added Ace of Warlords, Ace of Portals.
+
+v1.12.09
+- Updated French and German localisations.
+- Added Smoking Heart of the Mountain to Lord Roccor (BRD).
+- Added Solakar Flamewreaths loot to 'Father Flame' on UBRS.
+
+v1.12.08
+- Fixed some more typos in the English version.
+- Updated German Translation.
+- Added World Spawns in anticipation of a new Atlas version and to give translators
+  time to work on it.
+
+v1.12.07
+- Updated Simplified Chinese translation.
+- Fixed a number of typos in the English translation.
+
+v1.12.06
+- Added Traditional Chinese support.
+
+v1.12.05
+- Release details unavailable.
+
+v1.12.04
+- Updated Korean Translation.
+
+v1.12.03
+- Fixed minor xml oversight.
+
+v1.12.02
+- Added Chinese translation from unauthorised thewow.cn version.
+
+v1.12.01
+- Added details to ZG item sets.
+
+v1.12.00
+- Added Korean localisation provided by k2hyun.
+- Fixed French localisation to work with Atlas 1.7.2.
+- Added a symbol to the right of boss line to indicate if there is loot.
+
+v1.11.07
+- Added AQ40 Class Set.
+
+v1.11.05
+- Updated French and German Translations.
+- Added AQ20 and ZG Class Sets.
+
+v1.11.00
+- Updated French and German Translations.
+
+v1.10.04
+- Fixed Options screen bug regarding optional dependancies being removed.
+- Fixed MC Random Boss Items.
+- Updated German translation (thanks Asurn).
+
+v1.10.02
+- Release details unavailable.
+
+v1.10.00
+- Fixed Felheart Slippers bug.
+- Fixed Blessed Qiraji Warhammer bug.
+
+v1.9.5
+- Release details unavailable.
+
+v1.9.1
+- Release details unavailable.
+
+v1.9.0
+- Fixed floating Options title.
+- Fixed the boss titles.
+- Added start of Scholo.
+
+v1.8.0
+- Fixed bug causing tooltips to scroll off the edge of the screen.
+
+v1.7.0
+- Added bug fix to deal with Atlas's new startup.
+- Fix to DM North (de) due to text change in Atlas 1.7.
+- Fix to SM (de) due to text change in Atlas 1.7.
+
+v1.6.08
+- Release details unavailable.
+
+v1.6.07
+- Fixed minor bug in German client.
+
+v1.6.06
+- Fixed bug with boss names not displaying properly.
+
+v1.6.01
+- Fix AQ20 Formatting.
+- Fix AQ20 for German Client.
+
+v1.6.0
+- Added asurn's data: UBRS, Strat (partial), DM Tribute and many drop rates (That was
+  AWESOME).
+
+v1.4.06
+- Added AQ40 Trash drops.
+- Added ZG Shared drops (Primal Hakkari Stuff).
+- Added AQ20 Class Books.
+
+v1.4.01
+- Added support for EquipCompare.
+
+v1.3.01
+- Fixed bug where atlasloot was highjacking the /atlas command.
+
+v1.2.08
+- Fixed problem with Garr.
+- Added drop rates to Blackwing Lair.
+- Added Blackwing Lair Trash Mobs epic drops.
+
+v1.2.06
+- Added code to allow drop rate to be added to tooltips, regardless of tooltip mode.
+
+v1.1.05
+- Release details unavailable.
+
+v1.1.01
+- Release details unavailable.
+

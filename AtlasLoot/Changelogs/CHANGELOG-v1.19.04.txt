@@ -1,0 +1,5 @@
+AtlasLoot v1.19.04
+
+- Added the option to make the loot table background opaque.
+- Added the option to show itemIDs at all times.
+- Fixed up Ring of the Earthshatterer.

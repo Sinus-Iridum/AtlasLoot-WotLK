@@ -1,0 +1,7 @@
+AtlasLoot v4.02.01
+
+- Added '/atlasloot reset' command so reset the loot page you last visited if you get
+  disconnected.
+- Added '/atlasloot options' command to open the options screen without a
+  FuBar/Minimap button.
+- Added the new Vindicator epic items.

@@ -1,0 +1,3 @@
+AtlasLoot v1.14.01
+
+- Updated German, Korean, Simp.

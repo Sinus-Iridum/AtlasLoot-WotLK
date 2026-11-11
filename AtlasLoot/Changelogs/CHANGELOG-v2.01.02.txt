@@ -1,0 +1,3 @@
+AtlasLoot v2.01.02
+
+- Fix for the Atlas version check.
